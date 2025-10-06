@@ -1,0 +1,32 @@
+---
+indexpage:
+  title: Azure Blob 儲存體文檔
+  summary: 開始透過NetApp控制台使用 Azure Blob 儲存體。
+  keywords: bluexp, documentation, storage, storage management, azure blob, netapp
+    console
+  lead: 開始透過NetApp控制台使用 Azure Blob 儲存體。
+  tiles:
+  - title: 開始
+    links:
+    - title: 查看 Azure Blob 儲存體帳戶
+      url: task-view-azure-blob-storage.html
+  - title: 管理 Azure Blob 儲存體帳戶
+    links:
+    - title: 新增 Blob 儲存帳戶
+      url: task-add-blob-storage.html
+    - title: 變更儲存帳戶設定
+      url: task-change-blob-storage-settings.html
+    - title: 將NetApp資料服務與 Azure Blob 儲存體結合使用
+      url: task-blob-enable-data-services.html
+  - title: 更多資訊
+    links:
+    - title: 用於控制台外管理的 Azure Blob 儲存體文檔
+      url: https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
+  - title: 部落格和社區
+    links:
+    - title: NetApp控制台
+      url: https://www.netapp.com/console
+    - title: NetApp資料服務
+      url: https://www.netapp.com/data-services/
+    - title: NetApp社群
+      url: https://community.netapp.com/

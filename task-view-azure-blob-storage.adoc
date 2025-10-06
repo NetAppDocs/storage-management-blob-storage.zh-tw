@@ -1,0 +1,46 @@
+---
+sidebar: sidebar 
+permalink: task-view-azure-blob-storage.html 
+keywords: blob storage, blob system, azure blob storage accounts, azure blob working environment 
+summary: 在 Azure 中安裝控制台代理程式後， NetApp控制台可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。 
+---
+= 查看 Azure Blob 儲存體帳戶
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+在 Azure 中安裝控制台代理程式後， NetApp控制台可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。  Azure Blob 系統已新增至系統頁面，以便您可以查看此資訊。
+
+您可以查看有關 Azure 儲存帳戶的詳細信息，包括位置、資源群組、已使用容量等。這些帳戶可用作NetApp備份和復原、 NetApp複製和同步以及NetApp Cloud Tiering 作業的目標。
+
+.步驟
+. https://docs.netapp.com/us-en/bluexp-setup-admin/task-quick-start-connector-azure.html["安裝控制台代理"^]在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。
+. 從導覽選單中，選擇*儲存>系統*。
++
+不久之後您應該會自動看到 Azure Blob 儲存系統。
+
++
+image:screenshot-azure-blob-we.png["Azure Blob 儲存系統的螢幕截圖。"]
+
+. 選擇系統。如果要使用 Azure Blob 儲存體啟用NetApp資料服務，請從右側窗格中選擇一項操作
++
+link:task-blob-enable-data-services.html["查看可用的資料服務並了解如何將它們與您的 Azure Blob 儲存帳戶一起使用"] 。
+
+. 選擇*進入系統*或雙擊系統，查看有關 Azure 儲存體帳戶的詳細資訊。
++
+image:screenshot-azure-blob-details.png["顯示 Azure Blob 系統詳細資訊的螢幕截圖：儲存帳戶總數、位置總數、資源群組、總容量等。"]
+
++
+除了預設顯示的列之外，您還可以捲動頁面以查看儲存帳戶的其他屬性；例如，標籤數量和已啟用的加密類型。
+
+
+
+.後續步驟Next steps
+您可以透過選擇image:button-horizontal-more.gif["三個點更多按鈕"]用於儲存帳戶。link:task-change-blob-storage-settings.html["點此了解詳情"] 。
+
+您可以透過選擇「新增儲存帳戶」來新增新的儲存桶。link:task-add-blob-storage.html["點此了解詳情"] 。

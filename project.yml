@@ -1,0 +1,39 @@
+---
+settings:
+  name: Azure Blob storage
+  internal:
+    pdf_enabled: true
+  prod:
+    pdf_enabled: true
+    harmony_enabled: false
+  rss_page: whats-new.html
+  langs: zh-tw,us-en,de-de,es-es,fr-fr,it-it,pt-br,ja-jp,ko-kr,zh-cn
+sidebar:
+  entries:
+  - title: Azure Blob 儲存體文檔
+    url: "/index.html"
+  - title: 發行說明
+    url: "/whats-new.html"
+  - title: 開始
+    entries:
+    - title: 查看 Azure Blob 儲存體帳戶
+      url: "/task-view-azure-blob-storage.html"
+  - title: 管理 Azure Blob 儲存體帳戶
+    entries:
+    - title: 新增的儲存帳戶
+      url: "/task-add-blob-storage.html"
+    - title: 變更儲存帳戶設定
+      url: "/task-change-blob-storage-settings.html"
+    - title: 將NetApp資料服務與 Azure Blob 儲存體結合使用
+      url: "/task-blob-enable-data-services.html"
+  - title: 知識和支持
+    entries:
+    - title: 註冊以獲得支持
+      url: "/task-support-registration.html"
+    - title: 獲取協助
+      url: "/task-get-help.html"
+  - title: 法律聲明
+    url: "/legal-notices.html"
+product-family:
+  name: Storage Management
+  repo: storage-management-family

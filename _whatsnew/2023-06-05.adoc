@@ -1,0 +1,11 @@
+= 能夠從BlueXP新增新的儲存帳戶
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+
+
+=== 能夠從BlueXP新增新的儲存帳戶
+
+您已經能夠在BlueXP Canvas 上查看 Azure Blob 儲存空間很長一段時間了。現在您可以直接從BlueXP新增新的儲存帳戶並變更現有儲存帳戶的屬性。xref:../task-add-blob-storage.html[了解如何新增的 Azure Blob 儲存體帳戶] 。
