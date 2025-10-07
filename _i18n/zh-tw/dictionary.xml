@@ -2,12 +2,10 @@
 <blocks>
   <block id="f9037e3eb23130835367334e3aa5a34b" category="doc">能夠從BlueXP新增新的儲存帳戶</block>
   <block id="7e4c7c60d975edb27a163364c9868139" category="inline-xref-macro">了解如何新增的 Azure Blob 儲存體帳戶</block>
-  <block id="f85f92208aecee0545b9eedb64b14672" category="paragraph">您已經能夠在BlueXP Canvas 上查看 Azure Blob 儲存空間很長一段時間了。現在您可以直接從BlueXP新增新的儲存帳戶並變更現有儲存帳戶的屬性。<block ref="127c39654391bed812f2268282064990" category="inline-xref-macro-rx"></block> 。</block>
   <block id="bc2fe31b1e2682a9a79513d792e9c721" category="doc">BlueXP現在是NetApp控制台</block>
   <block id="745be0d280d894f70c3f88e76f519456" category="paragraph">BlueXP已重新命名並重新設計，以更好地反映其在管理資料基礎架構中的作用。</block>
   <block id="7e4f7c37590688c797d9b40e3a3423e3" category="paragraph">NetApp控制台提供企業級跨本地和雲端環境的儲存和資料服務的集中管理，提供即時洞察、更快的工作流程和簡化的管理。</block>
   <block id="2ef9d641d45afe99b74ad6f9a9f797ad" category="inline-link">NetApp控制台發行說明</block>
-  <block id="9d88b780dd182bc558e5dd7624d35838" category="paragraph">有關更改的詳細信息，請參閱<block ref="857ac87b6d807bceb0af9d0ff774da69" category="inline-link-rx"></block>。</block>
   <block id="d41d8cd98f00b204e9800998ecf8427e" category="summary"></block>
   <block id="30d965eef5ba25c6b9998ae38270b43e" category="doc">法律聲明</block>
   <block id="e9c44bbfd795a5d63d74c6a77afee70d" category="paragraph">法律聲明提供對版權聲明、商標、專利等的存取。</block>
@@ -28,7 +26,6 @@
   <block id="c0227cef6f07a8cd2ac72f2945b031aa" category="section-title">開源</block>
   <block id="9b73989307c1975dfa4d5e1581e4afe8" category="paragraph">通知文件提供有關NetApp軟體中使用的第三方版權和許可的資訊。</block>
   <block id="50dbf63cd0ab8144a287e5cd6a0f1de2" category="inline-link">NetApp控制台通知</block>
-  <block id="e672b1ea49afca81ea77f91f12f606ea" category="paragraph"><block ref="e672b1ea49afca81ea77f91f12f606ea" category="inline-link-rx"></block></block>
   <block id="3572522b9cf12bb382fd0920f5745fd0" category="summary">一旦您的 Azure Blob 儲存系統在NetApp控制台系統頁面中可用，您就可以直接從控制台新增其他儲存帳戶。</block>
   <block id="98249a942e9f70229e82c312e65b0c3e" category="doc">在NetApp控制台中新增 Azure Blob 儲存體帳戶</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">步驟</block>
@@ -79,22 +76,18 @@
   <block id="518fa4ed7cef478f91e710fa235bf797" category="inline-link">有關客戶管理密鑰的更多信息</block>
   <block id="1c996ef0ac245038c210c7f6136b7a5f" category="paragraph">請參閱 Microsoft Azure 文檔<block ref="00b60a199735a6cd55c721820633fd18" category="inline-link-rx"></block>， 和<block ref="179ce78dfc1dee8d313bdcb48c576259" category="inline-link-rx"></block>。</block>
   <block id="4075c13a9dc3ab5fe72584ab95dcb280" category="list-text">選擇“*新增*”來建立儲存桶。</block>
-  <block id="743c7f25a48e123c93c9fc954e6a69df" category="summary">在BlueXP中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。</block>
   <block id="6650dfeb4f458c61b2949845625bd24c" category="doc">將NetApp資料服務與 Azure Blob 儲存體結合使用</block>
   <block id="1b2bcb14630e84f98ecf8fc8ba9e1bd7" category="paragraph">在NetApp控制台中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。</block>
   <block id="8244f0a4bfcb8635db2f91ef5aa1b9eb" category="list-text">使用* NetApp Backup and Recovery* 將資料從本機ONTAP和Cloud Volumes ONTAP系統備份到 Azure Blob 儲存體。</block>
   <block id="de91c1448816840d85691a77ebd16003" category="paragraph">首先，導覽至「系統」頁面。將本機ONTAP或Cloud Volumes ONTAP系統拖曳到 Azure Blob 儲存系統上。</block>
   <block id="d86f0808bf63647bc6d2990fee15f32a" category="inline-link">了解有關將ONTAP資料備份到 Azure Blob 儲存的更多信息</block>
-  <block id="95af42d58740cb6ef9743795caced435" category="paragraph"><block ref="a81ea9edabd79d5dc24a3011f7940a63" category="inline-link-rx"></block> 。</block>
   <block id="95578947246790f85684248eaa680963" category="list-text">使用 * NetApp Cloud Tiering* 將非活動資料從本機ONTAP叢集分層到 Azure Blob 儲存體。</block>
   <block id="565724b78e68c2fe59a7fe137cb67cf4" category="paragraph">首先，導覽至「系統」頁面。將本機ONTAP系統拖曳到 Azure Blob 儲存系統上。</block>
   <block id="683411769b2e2b5ee5d1c8ac476393d4" category="inline-link">了解有關將ONTAP資料分層到 Azure Blob 儲存的更多信息</block>
-  <block id="f8f7dea78fa7518dbbdf96d1aafadc4b" category="paragraph"><block ref="55d91164053c84267300c3db4638255c" category="inline-link-rx"></block> 。</block>
   <block id="fbf760e5fd50e3458e72728d6cfcdd8c" category="list-text">使用* NetApp Copy and Sync* 將資料同步到 Azure Blob 儲存帳戶或從 Azure Blob 儲存帳戶同步資料。</block>
   <block id="92f68f59c4c56b8e291f44d42de2d134" category="paragraph">首先，導覽至「系統」頁面。將來源系統拖曳到目標系統上。您的 Azure Blob 儲存系統可以是來源也可以是目標。</block>
   <block id="ae6c3cec15a4ac482ea9a67236df0484" category="paragraph">您也可以選擇您的 Azure Blob 儲存系統，然後從服務面板中選擇*複製和同步*，以將資料同步至 Azure Blob 儲存體帳戶或從 Azure Blob 儲存體帳戶同步資料。</block>
   <block id="457a1cf5fd2ca976e622a9a914d24bad" category="inline-link">了解有關複製和同步的更多信息</block>
-  <block id="390b3380d403721d5ae98adafc131592" category="paragraph"><block ref="f9b2d2345f65b81f6f23df634577d11f" category="inline-link-rx"></block> 。</block>
   <block id="3cdcdc716a6a72fc6747db0e7fc271df" category="summary">一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，您就可以直接從NetApp控制台變更某些儲存帳戶屬性。</block>
   <block id="326e8a2426191fe14f044e4c0c5c2763" category="doc">在NetApp控制台中變更 Azure Blob 儲存帳戶設定</block>
   <block id="e4d20ea28e0dccf4440f8908211c905a" category="paragraph">請注意，您無法變更儲存帳戶名稱、Azure 區域或儲存的效能類型。</block>
@@ -204,7 +197,6 @@
   <block id="9d25e9a3093ef1c625de6c96383dadc4" category="paragraph">在 Azure 中安裝控制台代理程式後， NetApp控制台可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。  Azure Blob 系統已新增至系統頁面，以便您可以查看此資訊。</block>
   <block id="3decc2b25551b75d7f00f21ece6c37ea" category="paragraph">您可以查看有關 Azure 儲存帳戶的詳細信息，包括位置、資源群組、已使用容量等。這些帳戶可用作NetApp備份和復原、 NetApp複製和同步以及NetApp Cloud Tiering 作業的目標。</block>
   <block id="947d9294996f8955f80ff03bc9f99324" category="inline-link">安裝控制台代理</block>
-  <block id="e305470faa4bea1f1f5144045f2855a6" category="list-text"><block ref="fa576e0e09315256214eb07edac2adf4" category="inline-link-rx"></block>在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。</block>
   <block id="59bd34e0021703b8d6db7819960639e9" category="list-text">從導覽選單中，選擇*儲存&gt;系統*。</block>
   <block id="a447fa14efc2bf91db07251c38fac4e1" category="paragraph">不久之後您應該會自動看到 Azure Blob 儲存系統。</block>
   <block id="86224655d8b1f0ade9e896b9fcf0b60c" category="inline-image-macro">Azure Blob 儲存系統的螢幕截圖。</block>
@@ -241,4 +233,11 @@
   <block id="baf9c0d022fa9e7a85fa77eeb954adbd" category="sidebar">新增的儲存帳戶</block>
   <block id="0143afd4b3b57a4efca22155b835b7f2" category="sidebar">變更儲存帳戶設定</block>
   <block id="0adc03eac86772ad2c75c8f140be417e" category="sidebar">知識和支持</block>
+  <block id="986ddb500dcbfc5d9995ab28bc27a477" category="paragraph">您已經能夠在BlueXP Canvas 上查看 Azure Blob 儲存空間很長一段時間了。現在您可以直接從BlueXP新增新的儲存帳戶並變更現有儲存帳戶的屬性。<block ref="da5959ee38843473d9246184c88364f6" category="inline-link-macro-rx"></block> 。</block>
+  <block id="7c2f2b72d5ae6fd05d7d6047507f2af7" category="paragraph">有關更改的詳細信息，請參閱<block ref="55233a601a39d3cf31ec58df3f760d9b" category="inline-link-rx"></block>。</block>
+  <block id="c87093fc5ce0aab848deaeae14c761b9" category="paragraph"><block ref="c87093fc5ce0aab848deaeae14c761b9" category="inline-link-rx"></block></block>
+  <block id="0acdb79db506f71e141b4b858a143a05" category="paragraph"><block ref="ac49df85e776f3658144e4570d832c99" category="inline-link-rx"></block> 。</block>
+  <block id="5de458d476f48f2b48be07aaa2ed728d" category="paragraph"><block ref="fa6adc59d924d47a66d1ce7306342ebd" category="inline-link-rx"></block> 。</block>
+  <block id="b7a9d1a982d7ad533f67bfcc152c0150" category="paragraph"><block ref="eb3ec74247e0c67b8ffacea7d75f8527" category="inline-link-rx"></block> 。</block>
+  <block id="de55cf1dcb46cf880eafc22afc211f46" category="list-text"><block ref="2ffbb079efc75d97cc35ff4a4c0cfde8" category="inline-link-rx"></block>在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。</block>
 </blocks>

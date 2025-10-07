@@ -19,7 +19,7 @@ summary: 在 Azure 中安裝控制台代理程式後， NetApp控制台可以自
 您可以查看有關 Azure 儲存帳戶的詳細信息，包括位置、資源群組、已使用容量等。這些帳戶可用作NetApp備份和復原、 NetApp複製和同步以及NetApp Cloud Tiering 作業的目標。
 
 .步驟
-. https://docs.netapp.com/us-en/bluexp-setup-admin/task-quick-start-connector-azure.html["安裝控制台代理"^]在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。
+. https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["安裝控制台代理"^]在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。
 . 從導覽選單中，選擇*儲存>系統*。
 +
 不久之後您應該會自動看到 Azure Blob 儲存系統。

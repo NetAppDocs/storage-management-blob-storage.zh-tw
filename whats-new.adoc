@@ -28,7 +28,7 @@ BlueXP已重新命名並重新設計，以更好地反映其在管理資料基�
 
 NetApp控制台提供企業級跨本地和雲端環境的儲存和資料服務的集中管理，提供即時洞察、更快的工作流程和簡化的管理。
 
-有關更改的詳細信息，請參閱 https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetApp控制台發行說明"]。
+有關更改的詳細信息，請參閱 https://docs.netapp.com/us-en/console-relnotes/index.html["NetApp控制台發行說明"]。
 
 
 
@@ -38,4 +38,4 @@ NetApp控制台提供企業級跨本地和雲端環境的儲存和資料服務�
 
 === 能夠從BlueXP新增新的儲存帳戶
 
-您已經能夠在BlueXP Canvas 上查看 Azure Blob 儲存空間很長一段時間了。現在您可以直接從BlueXP新增新的儲存帳戶並變更現有儲存帳戶的屬性。xref:../task-add-blob-storage.html[了解如何新增的 Azure Blob 儲存體帳戶] 。
+您已經能夠在BlueXP Canvas 上查看 Azure Blob 儲存空間很長一段時間了。現在您可以直接從BlueXP新增新的儲存帳戶並變更現有儲存帳戶的屬性。link:https://docs.netapp.com/us-en/storage-management-blob-storage/["了解如何新增的 Azure Blob 儲存體帳戶"^] 。
