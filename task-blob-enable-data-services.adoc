@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-blob-enable-data-services.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: 在NetApp控制台中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。 
+summary: 在NetApp Console中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。 
 ---
 = 將NetApp資料服務與 Azure Blob 儲存體結合使用
 :hardbreaks:
@@ -14,9 +14,9 @@ summary: 在NetApp控制台中發現 Azure Blob 儲存帳戶後，您可以使�
 
 
 [role="lead"]
-在NetApp控制台中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。
+在NetApp Console中發現 Azure Blob 儲存帳戶後，您可以使用NetApp資料服務進行備份、分層和資料同步。
 
-* 使用* NetApp Backup and Recovery* 將資料從本機ONTAP和Cloud Volumes ONTAP系統備份到 Azure Blob 儲存體。
+* 使用 * NetApp Backup and Recovery* 將資料從本機ONTAP和Cloud Volumes ONTAP系統備份到 Azure Blob 儲存體。
 +
 首先，導覽至「系統」頁面。將本機ONTAP或Cloud Volumes ONTAP系統拖曳到 Azure Blob 儲存系統上。
 
@@ -30,7 +30,7 @@ https://docs.netapp.com/us-en/data-services-backup-recovery/concept-ontap-backup
 +
 https://docs.netapp.com/us-en/data-services-cloud-tiering/task-tiering-onprem-azure.html["了解有關將ONTAP資料分層到 Azure Blob 儲存的更多信息"^] 。
 
-* 使用* NetApp Copy and Sync* 將資料同步到 Azure Blob 儲存帳戶或從 Azure Blob 儲存帳戶同步資料。
+* 使用 * NetApp Copy and Sync* 將資料同步到 Azure Blob 儲存帳戶或從 Azure Blob 儲存帳戶同步資料。
 +
 首先，導覽至「系統」頁面。將來源系統拖曳到目標系統上。您的 Azure Blob 儲存系統可以是來源也可以是目標。
 

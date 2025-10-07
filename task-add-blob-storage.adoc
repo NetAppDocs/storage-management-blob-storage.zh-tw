@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-add-blob-storage.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, add storage accounts, netapp console, system 
-summary: 一旦您的 Azure Blob 儲存系統在NetApp控制台系統頁面中可用，您就可以直接從控制台新增其他儲存帳戶。 
+summary: 一旦您的 Azure Blob 儲存系統在NetApp Console系統頁面中可用，您就可以直接從控制台新增其他儲存帳戶。 
 ---
-= 在NetApp控制台中新增 Azure Blob 儲存體帳戶
+= 在NetApp Console中新增 Azure Blob 儲存體帳戶
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: 一旦您的 Azure Blob 儲存系統在NetApp控制台系統頁面中�
 
 
 [role="lead"]
-一旦您的 Azure Blob 儲存系統在NetApp控制台系統頁面中可用，您就可以直接從控制台新增其他儲存帳戶。
+一旦您的 Azure Blob 儲存系統在NetApp Console系統頁面中可用，您就可以直接從控制台新增其他儲存帳戶。
 
 .步驟
 . 在「系統」頁面中，選擇 Azure Blob 儲存系統以查看其概覽頁面。
@@ -69,7 +69,7 @@ https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage
 選擇您是否要使用*標準*或*進階*效能儲存。 https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview#types-of-storage-accounts["有關儲存帳戶類型的信息，請參閱 Microsoft 文檔"^] 。
 
 ** _標準_效能用於通用 v2 儲存帳戶。大多數情況下建議使用這種類型的帳戶。
-** _Premium_ 效能用於需要低延遲的場景。有三種類型的進階儲存帳戶可用：區塊 Blob、檔案共用和頁 Blob。
+** _Premium_ 效能用於需要低延遲的場景。有三種類型的高級儲存帳戶可用：區塊 blob、檔案共用和頁面 blob。
 
 
 |===

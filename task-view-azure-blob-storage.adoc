@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-view-azure-blob-storage.html 
 keywords: blob storage, blob system, azure blob storage accounts, azure blob working environment 
-summary: 在 Azure 中安裝控制台代理程式後， NetApp控制台可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。 
+summary: 在 Azure 中安裝控制台代理程式後， NetApp Console可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。 
 ---
 = 查看 Azure Blob 儲存體帳戶
 :hardbreaks:
@@ -14,9 +14,9 @@ summary: 在 Azure 中安裝控制台代理程式後， NetApp控制台可以自
 
 
 [role="lead"]
-在 Azure 中安裝控制台代理程式後， NetApp控制台可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。  Azure Blob 系統已新增至系統頁面，以便您可以查看此資訊。
+在 Azure 中安裝控制台代理程式後， NetApp Console可以自動發現安裝了控制台代理程式的 Azure 訂閱中的 Azure 儲存體帳戶的資訊。  Azure Blob 系統已新增至系統頁面，以便您可以查看此資訊。
 
-您可以查看有關 Azure 儲存帳戶的詳細信息，包括位置、資源群組、已使用容量等。這些帳戶可用作NetApp備份和復原、 NetApp複製和同步以及NetApp Cloud Tiering 作業的目標。
+您可以查看有關 Azure 儲存帳戶的詳細信息，包括位置、資源群組、已使用容量等。這些帳戶可用作NetApp Backup and Recovery、 NetApp Copy and Sync以及NetApp Cloud Tiering操作的目標。
 
 .步驟
 . https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["安裝控制台代理"^]在您想要查看 Azure Blob 儲存體帳戶的 Azure 帳戶中。

@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-change-blob-storage-settings.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: 一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，您就可以直接從NetApp控制台變更某些儲存帳戶屬性。 
+summary: 一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，您就可以直接從NetApp Console變更某些儲存帳戶屬性。 
 ---
-= 在NetApp控制台中變更 Azure Blob 儲存帳戶設定
+= 在NetApp Console中變更 Azure Blob 儲存帳戶設定
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: 一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，�
 
 
 [role="lead"]
-一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，您就可以直接從NetApp控制台變更某些儲存帳戶屬性。
+一旦您的 Azure Blob 儲存系統在「系統」頁面中可用，您就可以直接從NetApp Console變更某些儲存帳戶屬性。
 
 請注意，您無法變更儲存帳戶名稱、Azure 區域或儲存的效能類型。
 
