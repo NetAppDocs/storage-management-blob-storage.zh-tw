@@ -31,6 +31,7 @@ image:screenshot-edit-azure-blob-storage.png["顯示如何從控制台編輯儲�
 
 
 
+[[change-the-project-details]]
 == 更改項目詳細信息
 
 在「專案詳細資料」部分，您可以變更儲存帳戶的訂閱和資源群組。
@@ -53,6 +54,7 @@ https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage
 
 
 
+[[add-or-change-tags-for-objects-in-the-storage-account]]
 == 新增或變更儲存帳戶中物件的標籤
 
 在_Tags_部分，您最多可以新增 10 個標籤鍵/值對，或者您可以變更或刪除標籤鍵/值對。當物件新增至儲存帳戶時，標籤就會套用至物件。如果您想要新增更多標籤，請選擇*新增標籤*。
@@ -63,6 +65,7 @@ https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs[
 
 
 
+[[change-the-encryption-setting]]
 == 更改加密設定
 
 在「加密」部分中，您可以變更要使用的資料加密類型，以保護對儲存帳戶中資料的存取。
